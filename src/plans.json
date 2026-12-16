@@ -9,7 +9,8 @@
     "max_members": 2,
     "price_cents_monthly": 0,
     "allows_custom_domain": false,
-    "allows_custom_css": false
+    "allows_custom_css": false,
+    "allows_hiding_credit": false
   },
   {
     "id": 2,
@@ -21,7 +22,8 @@
     "max_members": 5,
     "price_cents_monthly": 2900,
     "allows_custom_domain": true,
-    "allows_custom_css": true
+    "allows_custom_css": true,
+    "allows_hiding_credit": true
   },
   {
     "id": 3,
@@ -33,6 +35,7 @@
     "max_members": 20,
     "price_cents_monthly": 9900,
     "allows_custom_domain": true,
-    "allows_custom_css": true
+    "allows_custom_css": true,
+    "allows_hiding_credit": true
   }
 ]

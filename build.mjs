@@ -85,8 +85,8 @@ function planFeatures(p) {
   return [
     p.max_projects === UNLIMITED ? "Unlimited projects" : count(p.max_projects, "project"),
     p.max_contributions === UNLIMITED
-      ? "Unlimited contributions"
-      : `${count(p.max_contributions, "contribution")}, across all projects`,
+      ? "Unlimited media items"
+      : `${count(p.max_contributions, "media item")}, across all projects`,
     p.max_members === UNLIMITED ? "Unlimited team members" : count(p.max_members, "team member"),
     ...(p.allows_custom_domain ? ["A custom URL for each project"] : []),
     ...(p.allows_custom_css ? ["Custom CSS"] : []),
