@@ -11,7 +11,7 @@ These terms are between **Halsey Solutions, LLC** ("we", "Roundware") and the or
 - **You decide** the terms between you and your participants, including who owns their recordings. You're responsible for getting their agreement, and parental permission where children take part.
 - Don't use Roundware for anything illegal or harmful (the list is below).
 - Roundware is run by a very small team, with no guaranteed uptime. Read [How Roundware is run](how-roundware-is-run.md) before relying on it for something critical.
-- Paid plans (when there are any) can be cancelled at any time, and stay active until the end of the period you paid for. If you're then over the free plan's limits, you get 60 days to sort it out before anything goes offline, and nothing is deleted without plenty of warning.
+- Paid plans (when there are any) can be cancelled at any time, and stay active until the end of the period you paid for. If you're then over your plan's limits, or after moving to a smaller plan, you get 60 days to sort it out before anything goes offline, and nothing is deleted without plenty of warning.
 - You can export all your data and leave at any time, in open formats (spreadsheets, JSON and the original files).
 - Roundware is open source. If roundware.app ever stops, you can run Roundware yourself and carry on.
 - The name "Roundware" is a trademark. Say your project is made with Roundware, but don't name your own service after it.
@@ -71,12 +71,12 @@ Once paid plans are offered:
 - **You can cancel at any time,** in the admin, with no fee and no need to give a reason.
 - **You keep everything you paid for until the end of the billing period.** After that you're not charged again, and your organization moves to the free plan.
 - **If you fit the free plan,** nothing changes: your projects stay up as they are.
-- **If you're over the free plan's limits** when the paid period ends:
-  - New contributions pause straight away. People can still listen, and participants see that the project isn't taking recordings right now.
-  - **You have 60 days** to export, delete down to the limits, or choose a paid plan again. We'll email you reminders along the way.
+- **If you're over your plan's limits,** when a paid period ends or after you move to a smaller plan:
+  - You can't add more projects or media items (recordings, photos, texts and speakers). Once you're more than 10% over on media items, new contributions pause. People can still listen, and participants see that the project isn't taking recordings right now.
+  - **You have 60 days** to export, delete down to the limits, or choose a larger plan. We'll email you reminders along the way.
   - **After 60 days,** the projects that put you over the limits go offline. They're no longer public, but nothing is deleted. You choose which projects stay; if you haven't, we keep the ones changed most recently.
   - **90 days after that,** the offline projects are deleted for good, as if you'd closed your account. We'll email you before that happens too.
-  - Choose a paid plan again at any point before then, and everything comes back as it was.
+  - Get back within the limits, by deleting or by choosing a larger plan, at any point before then, and everything comes back as it was.
 - **We don't refund the rest of a period you've already paid for.** If something went wrong on our side, or your situation is unusual, write to us. We're nice and reasonable.
 - **Prices:** if we change a plan's price, we'll tell you at least 30 days before it affects you, and you can cancel before then.
 
