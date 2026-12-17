@@ -120,7 +120,7 @@ These are all needed for Roundware to work, or they remember your own choices, s
 - **Your name and email as a participant:** until you ask to have them removed, or the organization clears them.
 - **The server's request log:** it contains no IP addresses and is overwritten as it fills, usually within a few weeks.
 - **When an organization closes its account:** we keep its data for 90 days, so it can be exported or the account reopened, and then delete it for good.
-- **Backups:** our database provider keeps daily backups for 7 days, so deleted data is fully gone within 7 days of being deleted. (Uploaded files aren't backed up yet; see [How Roundware is run](how-roundware-is-run.md).)
+- **Backups:** our database provider keeps daily backups of the database for 7 days, and our own nightly backups of the database and uploaded files keep deleted data for at most 7 days, so deleted data is fully gone within 7 days of being deleted. See [How Roundware is run](how-roundware-is-run.md).
 
 ## 9. Your choices and rights
 
@@ -149,7 +149,7 @@ If something goes wrong that affects your data, we'll tell the affected organiza
 
 ## 12. Where data is stored
 
-Everything is stored in the USA (DigitalOcean's New York data centers). If you're in Europe or the UK, that means your data leaves your region. For organizations there, our [Data Processing Agreement](dpa.md) includes the standard legal protections for such transfers.
+Everything is stored in the USA (DigitalOcean's data centers in New York, with backups in San Francisco). If you're in Europe or the UK, that means your data leaves your region. For organizations there, our [Data Processing Agreement](dpa.md) includes the standard legal protections for such transfers.
 
 ## 13. Changes to this policy
 

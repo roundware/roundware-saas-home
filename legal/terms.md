@@ -86,7 +86,7 @@ Cancelling a paid plan is different from closing your account (section 7). Closi
 
 - We work hard to keep Roundware running well, but we can't promise it will always be available, or free of errors. There's no service level agreement. [How Roundware is run](how-roundware-is-run.md) explains what we do and can't do.
 - We may change or improve Roundware. If we remove something you rely on, we'll give you reasonable notice where we can.
-- **Keep your own copies** of contributions that matter to you. Uploaded files aren't backed up yet (see [How Roundware is run](how-roundware-is-run.md)).
+- **Keep your own copies** of contributions that matter to you. We back up the database and uploaded files every night, but no backup is a guarantee (see [How Roundware is run](how-roundware-is-run.md)).
 
 ## 7. Leaving
 

@@ -12,7 +12,7 @@
 
 | Company | What it does for Roundware | What data it handles | Where |
 |---|---|---|---|
-| **DigitalOcean, LLC** | Servers, database, file storage and its delivery network, domain names | Everything stored in Roundware: accounts, contributions and their files, activity | USA (New York) |
+| **DigitalOcean, LLC** | Servers, database, file storage and its delivery network, domain names | Everything stored in Roundware: accounts, contributions and their files, activity | USA (New York; backups in San Francisco) |
 | **Netlify, Inc.** | Hosts the admin website (admin.roundware.app) | Visitors' IP addresses as they load the site; no stored data | USA, with a worldwide delivery network |
 | **Google LLC — Google Maps Platform** | Maps, place search, and finding a place's address | Visitors' IP addresses and map activity, and place-search text as it's typed | USA |
 | **Resend (Plus Five Five, Inc.)** | Sends Roundware's emails | Recipients' email addresses and the email's content. Contribution notifications include a participant's name and email, if they gave them | USA |

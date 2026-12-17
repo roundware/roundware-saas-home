@@ -8,12 +8,12 @@ Roundware is a small operation. It's run by one person, with no outside funding,
 
 - **Good:**
   - Encrypted connections everywhere and scrambled passwords.
+  - Nightly backups of the database and uploaded files, in a second location.
   - Limits on abuse.
   - No tracking, ads or data sales.
   - The code is open source, so anyone can check it.
 - **Limited:**
   - One person runs it, and there's no 24/7 support or guaranteed uptime.
-  - Uploaded files aren't backed up yet.
   - Everything is hosted in the USA.
   - Contributions' files are reachable by anyone with their link.
 - **Never locked in:** you can export everything in open formats, and because Roundware is open source, you can run it yourself if roundware.app ever stops.
@@ -40,13 +40,13 @@ Roundware is a small operation. It's run by one person, with no outside funding,
 
 **No guaranteed uptime.** We don't offer a service level agreement (SLA) or credits for downtime. Our hosting is reliable, but there's no promise.
 
-**Backups.** Our database provider (DigitalOcean) backs up the database daily and keeps each backup for 7 days. **Uploaded files (audio, photos) aren't backed up yet.** If the file storage itself lost data, those files couldn't be restored. Ideally there would be a second copy elsewhere; it's planned, but not done. *What it means:* keep your own copy of contributions that matter to you. You can download them from the admin.
+**Backups.** Our database provider (DigitalOcean) backs up the database daily and keeps each backup for 7 days. Each night we also copy the database and every new uploaded file (audio, photos) to a second location: another of DigitalOcean's data centers, in San Francisco. We keep the last 7 nightly copies of the database. A file deleted from Roundware stays in the backup for up to 7 days, so a mistake can be undone, and is then removed. Both locations are with the same provider, so a problem with our DigitalOcean account itself could reach both. *What it means:* if the database or file storage lost data, we could restore it as it was the night before. It's still wise to keep your own copy of contributions that matter most to you. You can download them from the admin.
 
 **Files are reachable by link.** Contribution files are stored at web addresses that anyone with the link can open, without signing in. That's what lets them play on a project's map, a share page or a podcast's website. Each address includes a long random part, so it can't be guessed or worked out from another one, and the list of files isn't public. *What it means:* anyone who's been given a file's link can open it, until the contribution is deleted along with its files. (Files uploaded before [DEPLOY DATE] have older, more predictable names.)
 
 **Deleting a contribution keeps its file by default.** When a team member deletes a contribution, the file is kept unless they choose "delete for good". This protects against mistakes; recordings can't be re-made. If you want a file gone, choose "delete for good", or ask us.
 
-**Hosted in the USA.** Everything is stored in New York. European and UK organizations can use Roundware under the transfer protections in our [Data Processing Agreement](dpa.md), but if you need your data to stay in Europe, we can't offer that yet.
+**Hosted in the USA.** Everything is stored in New York, with backups in San Francisco. European and UK organizations can use Roundware under the transfer protections in our [Data Processing Agreement](dpa.md), but if you need your data to stay in Europe, we can't offer that yet.
 
 **No certifications.** Roundware has no SOC 2, ISO 27001 or similar certification; they cost more than a project this size can carry. We're glad to answer security questionnaires honestly, and the code is open for review.
 

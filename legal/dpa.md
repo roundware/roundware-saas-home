@@ -45,7 +45,7 @@ We take reasonable technical and organizational measures to protect your data, s
 - limited server access;
 - error reports stripped of personal details;
 - photos stored without location metadata;
-- daily database backups.
+- daily backups of the database, and nightly backups of the database and uploaded files in a second location.
 
 We'll keep these measures at least as strong as they are now.
 
